@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://domik.onrender.com/sitemap.xml
