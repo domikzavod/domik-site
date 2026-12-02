@@ -271,6 +271,53 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 #pcat{display:none}
 @media print{body>*:not(#pcat){display:none!important}#pcat{display:block!important;color:#000;background:#fff;font:14px/1.45 Arial,sans-serif;padding:0}#pcat h1{font:700 24px Arial;color:#000;margin:0 0 4px}#pcat .it{break-inside:avoid;border-bottom:1px solid #ccc;padding:10px 0}#pcat .it b{font-size:15px}#pcat img{width:70px;height:70px;float:left;margin-right:12px;object-fit:cover;border-radius:6px}#pcat .it:after{content:"";display:block;clear:both}}
 
+/* v4 premium */
+html{scroll-padding-top:76px}
+.hero2{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 90px;isolation:isolate;background:#0b0b0c}
+.hbg{position:absolute;inset:0;z-index:-2}
+.hbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.hbg img.on{opacity:1;animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+.hov{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,11,12,.92) 0%,rgba(11,11,12,.72) 42%,rgba(11,11,12,.25) 100%),linear-gradient(0deg,#0b0b0c 0%,transparent 28%)}
+@media(max-width:800px){.hov{background:linear-gradient(0deg,rgba(11,11,12,.95) 0%,rgba(11,11,12,.78) 55%,rgba(11,11,12,.4) 100%)}.hero2{align-items:flex-end;padding-bottom:110px}}
+.hc2{width:100%}.hc2>div{max-width:640px}
+.hcap{position:absolute;right:24px;bottom:28px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right;font-size:13px;color:#d9d3c9}
+.hcap b{font:600 15px var(--fd);color:#fff}.hcap small{opacity:.7}
+.hdots{display:flex;gap:8px}.hdots i{width:26px;height:4px;border-radius:4px;background:rgba(255,255,255,.28);transition:all .4s;cursor:pointer}.hdots i.on{width:44px;background:var(--acc)}
+@media(max-width:800px){.hcap{display:none}}
+.scrl{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.4);border-radius:14px}
+.scrl::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:3px;background:var(--acc);animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media(max-width:800px){.scrl{display:none}}
+.ba.r{aspect-ratio:720/1075;width:min(400px,88vw)}
+.ba .lb.l2 b{font-weight:800}
+.rooms{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.rooms button{display:flex;align-items:center;gap:10px;padding:8px 18px 8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:14.5px;transition:all .2s}
+.rooms button i{width:32px;height:32px;border-radius:50%;border:2px solid rgba(255,255,255,.3)}.rooms button.on{border-color:var(--acc);background:rgba(255,138,61,.12)}
+/* system */
+.sy{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:10px}
+.sy::before,.sy::after{content:"";position:absolute;left:6%;right:6%;top:34px;height:2px;background:var(--line);z-index:0}
+.sy::after{background:var(--grad);right:auto;width:0;transition:width 2.2s ease .3s;box-shadow:0 0 14px rgba(255,138,61,.7)}.sy.in::after{width:88%}
+.sp5{position:relative;z-index:1;text-align:center;cursor:pointer}
+.sp5 .no{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);font:700 22px var(--fd);color:var(--acc2);box-shadow:0 0 0 6px var(--bg)}
+.sp5 .im{aspect-ratio:1;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#0f0f10;transition:all .3s}.sp5 img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.sp5:hover .im{border-color:#5a3d26;transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(255,138,61,.5)}.sp5:hover img{transform:scale(1.07)}
+.sp5 h3{font:700 17px var(--fd);margin:14px 0 4px}.sp5 p{color:var(--hint);font-size:14px;padding:0 6px}.sp5 small{display:block;margin-top:6px;color:var(--acc2);font-weight:700;font-size:12.5px}
+@media(max-width:900px){.sy{grid-template-columns:1fr 1fr}.sy::before,.sy::after{display:none}.sp5:last-child{grid-column:1/-1;max-width:50%;margin:0 auto}}
+/* ideas bento */
+.bn{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.bt{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0f0f10;cursor:pointer;padding:0;text-align:left}
+.bt img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.bt:hover img{transform:scale(1.07)}
+.bt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.8))}
+.bt span{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;font-weight:800;font-size:15px}
+.bt:nth-child(1){grid-column:span 2;grid-row:span 2}.bt:nth-child(2),.bt:nth-child(3),.bt:nth-child(4),.bt:nth-child(5){grid-row:span 2}.bt:nth-child(6){grid-column:span 2}
+@media(max-width:800px){.bn{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.bt:nth-child(1){grid-column:span 2}.bt:nth-child(6){grid-column:span 2;grid-row:span 1}}
+.ml{width:min(860px,100%)}.ml .mi img{aspect-ratio:auto;max-height:80vh;object-fit:cover}
+/* spotlight */
+.sp{position:relative}
+.sp::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,138,61,.17),transparent 70%);pointer-events:none;z-index:1}
+.sp:hover::before{opacity:1}
+
 /* mobile bar */
 .mbar{display:none}
 @media(max-width:700px){.mbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:flex;gap:10px}.mbar a{flex:1;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;box-shadow:0 12px 30px -8px #000}.mbar a:first-child{background:var(--grad);color:#1a1008}.mbar a:last-child{background:var(--panel2);border:1px solid var(--line)}.mbar svg{width:19px;height:19px}}
@@ -292,9 +339,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 </div></header>
 
 <main id="top">
-<div class="hero"><div class="w hg">
-<div>
-<span class="tag rv"><i></i><span data-l="ru">Домик Завод · собственное производство · Ташкент</span><span data-l="uz">O'z ishlab chiqarishimiz · Toshkent</span></span>
+<div class="hero2"><div class="hbg" id="hbg"><img class="on" src="h1.jpg" alt="Interior" fetchpriority="high"><img src="h2.jpg" alt="" loading="lazy"><img src="h3.jpg" alt="" loading="lazy"><img src="h4.jpg" alt="" loading="lazy"><img src="h5.jpg" alt="" loading="lazy"></div><div class="hov"></div>
+<div class="w hc2"><div>
+<span class="tag rv"><i></i><span data-l="ru">Домик Завод · собственное производство · Ташкент</span><span data-l="uz">Domik Zavod · o'z ishlab chiqarishimiz · Toshkent</span></span>
 <h1 class="rv"><span data-l="ru">Сухие смеси, шпаклёвки и краски <em>от производителя</em></span><span data-l="uz">Quruq qorishmalar, shpaklyovka va bo'yoqlar <em>ishlab chiqaruvchidan</em></span></h1>
 <p class="lead rv"><span data-l="ru">DOMIK — это ZERO MIX, ZeroGips, ZERO ART и краски DOMIK: всё для ровных стен, пола и фасада. Выпускаем сами, консультируем и помогаем выбрать.</span><span data-l="uz">DOMIK — bu ZERO MIX, ZeroGips, ZERO ART va DOMIK bo'yoqlari: tekis devor, pol va fasad uchun hammasi. O'zimiz ishlab chiqaramiz, maslahat beramiz va tanlashga yordam beramiz.</span></p>
 <div class="cta rv">
@@ -305,14 +352,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 <div><b data-count="19">19</b><span data-l="ru">материалов в каталоге</span><span data-l="uz">katalogdagi materiallar</span></div>
 <div><b data-count="4">4</b><span data-l="ru">собственных марки</span><span data-l="uz">o'z markamiz</span></div>
 <div><b data-count="6">6</b><span data-l="ru">дней в неделю на связи</span><span data-l="uz">haftada 6 kun aloqada</span></div>
-</div>
-</div>
-<div class="pw rv"><div class="glow"></div>
-<div class="phone"><video src="hero.mp4" poster="c5.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DOMIK"></video></div>
-<div class="chip a">🏭 <span data-l="ru">Свой цех</span><span data-l="uz">O'z sexi</span></div>
-<div class="chip b">🎨 <span data-l="ru">Краски и декор</span><span data-l="uz">Bo'yoq va dekor</span></div>
-</div>
-</div></div>
+</div></div></div>
+<div class="hcap" aria-live="polite"><small data-l="ru">Визуализации из наших роликов</small><small data-l="uz">Videolarimizdagi vizualizatsiyalar</small><b id="hct"></b><div class="hdots" id="hdots"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="scrl" aria-hidden="true"></div></div>
 
 <div class="mq" aria-hidden="true"><div class="mt"><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span></div></div>
 
@@ -330,10 +372,27 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 <div class="rv"><div class="ba" id="ba"><img src="ba_before.jpg" alt="До" width="720" height="1280" loading="lazy"><img class="af" src="ba_after.jpg" alt="После" width="720" height="1280" loading="lazy"><div class="ln"></div><div class="kn">⇄</div><span class="lb l1"><span data-l="ru">ДО</span><span data-l="uz">OLDIN</span></span><span class="lb l2"><span data-l="ru">ПОСЛЕ</span><span data-l="uz">KEYIN</span></span><input type="range" min="0" max="100" value="50" aria-label="before after"></div></div>
 </div></section>
 
+<section id="palette" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="w bag">
+<div><div class="eyebrow rv"><span data-l="ru">Цвет меняет всё</span><span data-l="uz">Rang hammasini o'zgartiradi</span></div>
+<h2 class="rv"><span data-l="ru">Один интерьер — разный характер</span><span data-l="uz">Bitta interyer — turli xarakter</span></h2>
+<p class="sec-lead rv"><span data-l="ru">Выберите комнату и потяните ползунок: слева нейтральный крем, справа цвет. Так работает палитра DOMIK, цвет и фактура задают характер дома.</span><span data-l="uz">Xonani tanlang va slayderni suring: chapda neytral krem, o'ngda rang. DOMIK palitrasi shunday ishlaydi, rang va tekstura uyning xarakterini belgilaydi.</span></p>
+<div class="rooms rv" id="rooms"></div>
+<p class="note rv"><span data-l="ru">Визуализации из наших роликов, оттенки условные. Точный цвет подберём при колеровке: позвоните или напишите.</span><span data-l="uz">Videolarimizdagi vizualizatsiyalar, ranglar shartli. Aniq rangni kolerovka paytida tanlaymiz: qo'ng'iroq qiling yoki yozing.</span></p>
+<div class="cta rv"><a class="btn p" href="#catalog"><span data-l="ru">Краски и декор</span><span data-l="uz">Bo'yoq va dekor</span></a></div></div>
+<div class="rv"><div class="ba r" id="ba2"><img src="ra0.jpg" alt="" width="720" height="1076" loading="lazy"><img class="af" src="ra1.jpg" alt="" width="720" height="1076" loading="lazy"><div class="ln"></div><div class="kn">⇄</div><span class="lb l1"><span data-l="ru">КРЕМ</span><span data-l="uz">KREM</span></span><span class="lb l2"><b id="crl"></b></span><input type="range" min="0" max="100" value="50" aria-label="colour slider"></div></div>
+</div></section>
+
 <section><div class="w">
 <div class="hd2 rv"><div class="eyebrow"><span data-l="ru">Почему DOMIK</span><span data-l="uz">Nega DOMIK</span></div>
 <h2><span data-l="ru">Делаем сами — отвечаем за материал</span><span data-l="uz">O'zimiz ishlab chiqaramiz — material uchun javob beramiz</span></h2></div>
 <div class="wg"><div class="wc rv"><i>🏭</i><h3><span data-l="ru">Собственное производство</span><span data-l="uz">O&#x27;z ishlab chiqarishimiz</span></h3><p><span data-l="ru">Все марки выпускаются в одном цехе в Ташкенте, под нашим контролем.</span><span data-l="uz">Barcha markalar Toshkentdagi bitta sexda, bizning nazoratimiz ostida ishlab chiqariladi.</span></p></div><div class="wc rv"><i>🧱</i><h3><span data-l="ru">Всё для отделки</span><span data-l="uz">Pardozlash uchun hammasi</span></h3><p><span data-l="ru">От грунтовки и шпаклёвки до красок, декоративных покрытий и гидроизоляции.</span><span data-l="uz">Gruntovka va shpaklyovkadan tortib bo&#x27;yoq, dekorativ qoplama va gidroizolyatsiyagacha.</span></p></div><div class="wc rv"><i>💬</i><h3><span data-l="ru">Совет мастера</span><span data-l="uz">Usta maslahati</span></h3><p><span data-l="ru">Поможем подобрать материал под вашу поверхность и задачу.</span><span data-l="uz">Sirtingiz va vazifangizga mos materialni tanlashga yordam beramiz.</span></p></div><div class="wc rv"><i>📲</i><h3><span data-l="ru">Заказ в Telegram</span><span data-l="uz">Telegramda buyurtma</span></h3><p><span data-l="ru">Каталог, корзина и оформление заказа в нашем боте в пару касаний.</span><span data-l="uz">Katalog, savat va buyurtma berish botimizda bir necha bosishda.</span></p></div></div>
+</div></section>
+
+<section id="system"><div class="w">
+<div class="hd2 rv"><div class="eyebrow"><span data-l="ru">Система DOMIK</span><span data-l="uz">DOMIK tizimi</span></div>
+<h2><span data-l="ru">От бетона до готового интерьера за 5 шагов</span><span data-l="uz">Betondan tayyor interyergacha 5 qadamda</span></h2>
+<p class="sec-lead"><span data-l="ru">Каждый слой решает свою задачу. Нажмите на материал, чтобы открыть карточку.</span><span data-l="uz">Har bir qatlam o'z vazifasini bajaradi. Kartochkani ochish uchun materialni bosing.</span></p></div>
+<div class="sy rv" id="sy"></div>
 </div></section>
 
 <section id="quiz"><div class="w">
@@ -448,6 +507,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 <div class="cta" style="margin-top:14px"><button class="btn" id="pdfb">📄 <span data-l="ru">Скачать каталог (PDF)</span><span data-l="uz">Katalogni yuklab olish (PDF)</span></button></div>
 </div></section>
 
+<section id="ideas"><div class="w">
+<div class="hd2 rv"><div class="eyebrow"><span data-l="ru">Вдохновение</span><span data-l="uz">Ilhom</span></div>
+<h2><span data-l="ru">Идеи интерьеров и фасадов</span><span data-l="uz">Interyer va fasad g'oyalari</span></h2>
+<p class="sec-lead"><span data-l="ru">Визуализации из наших роликов. Нажмите, чтобы рассмотреть, и подберите материалы для такого результата.</span><span data-l="uz">Videolarimizdagi vizualizatsiyalar. Ko'rish uchun bosing va shunday natija uchun materiallarni tanlang.</span></p></div>
+<div class="bn rv" id="bn"></div>
+</div></section>
+
 <section id="works"><div class="w">
 <div class="hd2 rv"><div class="eyebrow"><span data-l="ru">Наши работы</span><span data-l="uz">Ishlarimiz</span></div>
 <h2><span data-l="ru">Как материалы выглядят в деле</span><span data-l="uz">Materiallar amalda qanday ko'rinadi</span></h2>
@@ -468,27 +534,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 <span class="play" aria-hidden="true"></span><span class="vt"><span data-l="ru">Цвета кухни: 4 пары</span><span data-l="uz">Oshxona ranglari: 4 ta juftlik</span></span></button>
 <button class="vc" data-v="8" aria-label="Новый дом готов… а потом приехала семья"><img src="c8.jpg" width="400" height="712" alt="Новый дом готов… а потом приехала семья" loading="lazy">
 <span class="play" aria-hidden="true"></span><span class="vt"><span data-l="ru">Новый дом готов… а потом приехала семья</span><span data-l="uz">Yangi uy bitdi… keyin oila ko&#x27;chib keldi</span></span></button></div>
-</div></section>
-
-<section id="palette" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="w pl">
-<div><div class="eyebrow rv"><span data-l="ru">Цвет интерьера</span><span data-l="uz">Interyer rangi</span></div>
-<h2 class="rv"><span data-l="ru">Примерьте палитру на комнату</span><span data-l="uz">Palitrani xonada sinab ko'ring</span></h2>
-<p class="sec-lead rv"><span data-l="ru">Пять палитр из наших роликов: чёрное золото, тёплый беж, шоколад, тёмно-синий и серый. Цвет и фактура задают характер дома.</span><span data-l="uz">Videolarimizdagi besh palitra: qora oltin, iliq bej, shokolad, to'q ko'k va kulrang. Rang va tekstura uyning xarakterini belgilaydi.</span></p>
-<div class="sw rv" id="sw"></div>
-<p class="note rv"><span data-l="ru">Оттенки условные, для вдохновения. Точный цвет подберём при колеровке: позвоните или напишите.</span><span data-l="uz">Ranglar shartli, ilhom uchun. Aniq rangni kolerovka paytida tanlaymiz: qo'ng'iroq qiling yoki yozing.</span></p>
-<div class="cta rv"><a class="btn p" href="#catalog"><span data-l="ru">Краски и декор</span><span data-l="uz">Bo'yoq va dekor</span></a></div></div>
-<div class="rv"><div class="room" id="room"><svg viewBox="0 0 600 420" role="img" aria-label="room">
-<rect class="wl" id="rw" width="600" height="300" fill="#d8c3a5"/><rect class="fl" id="rf" y="300" width="600" height="120" fill="#6b4a32"/>
-<rect y="296" width="600" height="8" fill="rgba(0,0,0,.25)"/>
-<rect x="60" y="60" width="150" height="170" rx="6" fill="#bfe3ff"/><path d="M60 145h150M135 60v170" stroke="rgba(255,255,255,.9)" stroke-width="6"/>
-<rect x="60" y="60" width="150" height="170" rx="6" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="5"/>
-<rect x="270" y="210" width="270" height="90" rx="20" fill="#e7dfd2"/><rect x="262" y="236" width="40" height="64" rx="14" fill="#e7dfd2"/><rect x="508" y="236" width="40" height="64" rx="14" fill="#e7dfd2"/>
-<rect x="290" y="196" width="230" height="40" rx="16" fill="#d3c8b6"/>
-<rect class="ac" id="ra" x="410" y="140" width="110" height="130" fill="#c9a24b" opacity="0"/>
-<rect class="ac" id="ra2" x="300" y="80" width="90" height="70" rx="4" fill="#c9a24b"/><rect x="306" y="86" width="78" height="58" rx="2" fill="rgba(0,0,0,.28)"/>
-<ellipse cx="300" cy="372" rx="170" ry="26" fill="rgba(0,0,0,.28)"/>
-<path d="M470 60v80" stroke="#222" stroke-width="3"/><path d="M440 140h60l-12 30h-36z" class="ac" id="ra3" fill="#c9a24b"/>
-</svg></div></div>
 </div></section>
 
 <section id="calc"><div class="w">
@@ -586,6 +631,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-off
 <div class="acts" style="margin-top:14px"><button class="btn p" id="olsend"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.8 15.6 9.6 19c.4 0 .6-.2.8-.4l2-1.9 4.2 3.1c.8.4 1.3.2 1.5-.7l2.7-12.8c.3-1.1-.4-1.6-1.2-1.3L2.9 10.2c-1 .4-1 1-.2 1.3l4.3 1.3 9.9-6.2c.5-.3.9-.1.5.2z"/></svg><span data-l="ru">Отправить в Telegram</span><span data-l="uz">Telegramga yuborish</span></button><a class="btn" href="tel:+998909299995"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-l="ru">Позвонить</span><span data-l="uz">Qo'ng'iroq</span></a><button class="ghost" id="olclr"><span data-l="ru">Очистить список</span><span data-l="uz">Ro'yxatni tozalash</span></button></div>
 <p class="note" style="margin:6px 0 0"><span data-l="ru">Список скопируется, и откроется наш бот: вставьте его в чат.</span><span data-l="uz">Ro'yxat nusxalanadi va botimiz ochiladi: uni chatga qo'ying.</span></p></div></div></div></dialog>
 <div id="pcat"></div>
+<dialog id="dl"><div class="md" data-close><div class="mb ml"><button class="x" data-close aria-label="close">×</button><div class="mi"><img id="dli" alt=""></div><div class="mt2"><h3 id="dlt"></h3><p class="ds"><span data-l="ru">Визуализация из ролика DOMIK. Подберём материалы, чтобы получить такой же результат.</span><span data-l="uz">DOMIK roligidan vizualizatsiya. Shunday natija uchun materiallarni tanlaymiz.</span></p><div class="acts"><button class="btn p" id="dlq"><span data-l="ru">Подобрать материалы</span><span data-l="uz">Materiallarni tanlash</span></button><a class="btn" href="https://t.me/domik_zavod_bot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.8 15.6 9.6 19c.4 0 .6-.2.8-.4l2-1.9 4.2 3.1c.8.4 1.3.2 1.5-.7l2.7-12.8c.3-1.1-.4-1.6-1.2-1.3L2.9 10.2c-1 .4-1 1-.2 1.3l4.3 1.3 9.9-6.2c.5-.3.9-.1.5.2z"/></svg><span data-l="ru">Спросить мастера</span><span data-l="uz">Ustadan so'rash</span></a></div></div></div></div></dialog>
+
 
 <script>
 const P={"zm_finish": {"kg": 20.0, "t": "ZERO MIX FINISH", "ts": "шпаклёвка", "tu": "ZERO MIX FINISH", "tsu": "shpaklyovka", "pack": "Мешок 20 кг", "packu": "Qop 20 kg", "d": "Шпаклёвка на цементной основе для внутренних работ. Идеально гладкая поверхность, легко наносится и шлифуется.", "du": "Ichki ishlar uchun sement asosidagi shpaklyovka. Mukammal silliq sirt, osongina suriladi va silliqlanadi."}, "zm_extra": {"kg": 25.0, "t": "ZERO MIX EXTRA", "ts": "усиленная смесь", "tu": "ZERO MIX EXTRA", "tsu": "kuchaytirilgan aralashma", "pack": "Мешок 25 кг", "packu": "Qop 25 kg", "d": "Усиленная сухая смесь на цементной основе для внутренних и наружных работ. Высокая прочность, устойчива к холоду и влаге.", "du": "Ichki va tashqi ishlar uchun sement asosidagi kuchaytirilgan quruq qorishma. Yuqori mustahkamlik, sovuqqa va namlikka chidamli."}, "zm_kley": {"kg": 25.0, "t": "ZERO MIX КЛЕЙ", "ts": "плиточный", "tu": "ZERO MIX KLEY", "tsu": "plitka yelimi", "pack": "Мешок 25 кг", "packu": "Qop 25 kg", "d": "Плиточный клей на цементной основе для внутренних и наружных работ. Сильная адгезия, устойчив к влаге и холоду.", "du": "Ichki va tashqi ishlar uchun sement asosidagi plitka yelimi. Kuchli yopishqoqlik, namlik va sovuqqa chidamli."}, "zm_rotstar": {"kg": 25.0, "t": "ZERO MIX ROTSTAR", "ts": "гипсовая штукатурка", "tu": "ZERO MIX ROTSTAR", "tsu": "gipsli shtukaturka", "pack": "Мешок 25 кг", "packu": "Qop 25 kg", "d": "Универсальная штукатурка на основе гипса для ручного нанесения на потолки и стены, для внутренних работ.", "du": "Gips asosidagi universal shtukaturka, shift va devorlarga qo'lda surish uchun, ichki ishlar uchun."}, "zm_pol": {"kg": 25.0, "t": "ZERO MIX ПОЛ", "ts": "наливной", "tu": "ZERO MIX POL", "tsu": "o'zi tekislanuvchi pol", "pack": "Мешок 25 кг", "packu": "Qop 25 kg", "d": "Самовыравнивающийся наливной пол на цементной основе для внутренних и наружных работ. Идеально ровная поверхность.", "du": "Ichki va tashqi ishlar uchun sement asosidagi o'zi tekislanuvchi quyma pol. Mukammal tekis sirt."}, "zm_fasad": {"kg": 20.0, "t": "ZERO MIX FASAD", "ts": "фасадная шпаклёвка", "tu": "ZERO MIX FASAD", "tsu": "fasad shpaklyovkasi", "pack": "Мешок 20 кг", "packu": "Qop 20 kg", "d": "Шпаклёвка на цементной основе для наружных работ. Морозостойкая и влагостойкая, ровная поверхность без трещин.", "du": "Tashqi ishlar uchun sement asosidagi shpaklyovka. Sovuq va namlikka chidamli, yoriqsiz tekis sirt."}, "zg_eco_finish": {"kg": 0, "t": "ZeroGips ECO FINISH POLIMER", "ts": "универсальная полимерная финишная шпаклёвка", "tu": "ZeroGips ECO FINISH POLIMER", "tsu": "universal polimer finish shpaklyovka", "pack": "", "packu": "", "d": "Универсальная полимерная финишная шпаклёвка профессиональной серии. Создаёт идеально гладкую поверхность, толщина слоя до 2 мм. Морозостойкая, с высокой адгезией (сцеплением). Для наружных и внутренних работ.", "du": "Professional seriyadagi universal polimer finish shpaklyovka. Mukammal silliq sirt hosil qiladi, qatlam qalinligi 2 mm gacha. Sovuqqa chidamli, yuqori adgeziyaga (yopishqoqlikka) ega. Tashqi va ichki ishlar uchun."}, "zg_super_finish": {"kg": 0, "t": "ZeroGips SUPER FINISH POLIMER", "ts": "универсальная полимерная финишная шпаклёвка", "tu": "ZeroGips SUPER FINISH POLIMER", "tsu": "universal polimer finish shpaklyovka", "pack": "", "packu": "", "d": "Универсальная полимерная финишная шпаклёвка профессиональной серии. Создаёт идеально гладкую поверхность, толщина слоя до 2 мм. Морозостойкая, с высокой адгезией (сцеплением). Для наружных и внутренних работ.", "du": "Professional seriyadagi universal polimer finish shpaklyovka. Mukammal silliq sirt hosil qiladi, qatlam qalinligi 2 mm gacha. Sovuqqa chidamli, yuqori adgeziyaga (yopishqoqlikka) ega. Tashqi va ichki ishlar uchun."}, "dm_facade": {"kg": 20.0, "t": "DOMIK акриловая фасадная краска (New)", "ts": "", "tu": "DOMIK akril fasad bo'yog'i (New)", "tsu": "", "pack": "Ведро 20 кг", "packu": "Chelak 20 kg", "d": "Водоэмульсионная акриловая краска нового поколения для фасадов. Стойкая к влаге и ветру, не выгорает, для бетонных и кирпичных стен.", "du": "Fasadlar uchun yangi avlod suv emulsiyali akril bo'yoq. Namlik va shamolga chidamli, rangi o'chmaydi, beton va g'isht devorlar uchun."}, "dm_matt_facade": {"kg": 0, "t": "DOMIK Matt Emulsion Paint Premium (фасадная)", "ts": "", "tu": "DOMIK Matt Emulsion Paint Premium (fasad)", "tsu": "", "pack": "", "packu": "", "d": "Матовая влагостойкая акриловая краска. Высокая укрывистость, отличная стойкость, экологичная, для внутренних и наружных работ.", "du": "Namlikka chidamli mat akril bo'yoq. Yuqori qoplovchanlik, ajoyib chidamlilik, ekologik toza, ichki va tashqi ishlar uchun."}, "dm_matt_interior": {"kg": 0, "t": "DOMIK Matt Emulsion Paint Premium (для внутренних работ)", "ts": "", "tu": "DOMIK Matt Emulsion Paint Premium (ichki ishlar)", "tsu": "", "pack": "", "packu": "", "d": "Матовая акриловая краска для стен и потолков. Высокая укрывистость, устойчива к мытью и влаге, экологичная, низкий VOC.", "du": "Devor va shiftlar uchun mat akril bo'yoq. Yuqori qoplovchanlik, yuvishga va namlikka chidamli, ekologik, past VOC."}, "dm_econom": {"kg": 0, "t": "DOMIK водоэмульсионная «Эконом»", "ts": "", "tu": "DOMIK suv emulsiyali «Ekonom»", "tsu": "", "pack": "", "packu": "", "d": "Водоэмульсионная краска для стен и потолков при внутренних работах. Моющаяся, экологичная, выгодная цена.", "du": "Ichki ishlarda devor va shiftlar uchun suv emulsiyali bo'yoq. Yuviladigan, ekologik, hamyonbop narx."}, "dm_acryl": {"kg": 20.0, "t": "DOMIK водоэмульсионная акриловая (New)", "ts": "", "tu": "DOMIK suv emulsiyali akril bo'yoq (New)", "tsu": "", "pack": "Ведро 20 кг", "packu": "Chelak 20 kg", "d": "Акриловая краска для внутренних работ. Легко и чисто наносится, быстро сохнет, ровная текстура без разводов, безопасна для детей и животных.", "du": "Ichki ishlar uchun akril bo'yoq. Yengil va toza suriladi, tez quriydi, bir tekis tekstura, chiziqlarsiz, bolalar va hayvonlar uchun xavfsiz."}, "za_primer": {"kg": 0, "t": "ZERO ART акриловая грунтпропитка", "ts": "", "tu": "ZERO ART akril gruntovka", "tsu": "", "pack": "Канистра 5 л", "packu": "Kanistra 5 l", "d": "Акриловая грунтовка глубокого проникновения. Укрепляет основание и повышает адгезию.", "du": "Chuqur singuvchi akril gruntovka. Sirtni mustahkamlaydi va yopishqoqlikni oshiradi."}, "dc_travertino": {"kg": 20.0, "t": "DOMIK TRAVERTINO", "ts": "декоративное покрытие", "tu": "DOMIK TRAVERTINO", "tsu": "dekorativ qoplama", "pack": "Ведро 20 кг", "packu": "Chelak 20 kg", "d": "Высокопластичный декоративный материал для отделки стен. Создаёт эффект натурального травертина. Прочное и долговечное покрытие, устойчиво к влаге и атмосферным воздействиям. Подходит для фасадных и интерьерных работ.", "du": "Devorlarni bezash uchun yuqori plastik dekorativ material. Tabiiy travertin ko'rinishini hosil qiladi. Mustahkam va uzoq muddatli qoplama, namlik va atmosfera ta'siriga chidamli. Fasad va interyerlar uchun mos."}, "dc_travertino_lak": {"kg": 10.0, "t": "ZERO ART TRAVERTINO LAK", "ts": "защитный лак", "tu": "ZERO ART TRAVERTINO LAK", "tsu": "himoya laki", "pack": "Ведро 10 кг", "packu": "Chelak 10 kg", "d": "Защитный лак для фасадных и внутренних работ. Надёжная защита поверхности, влагоотталкивающий эффект, устойчивость к УФ-лучам и погодным условиям. Сохраняет естественный вид травертина.", "du": "Fasad va ichki ishlar uchun himoya laki. Yuzani ishonchli himoya qiladi, suvni itaruvchi xususiyatga ega, UV nurlaridan va ob-havo ta'siridan asraydi. Travertinning tabiiy ko'rinishini saqlab qoladi."}, "dc_jemchug": {"kg": 10.0, "t": "DOMIK Jemchug Lak", "ts": "Premium Decorative Finish", "tu": "DOMIK Jemchug Lak", "tsu": "Premium Decorative Finish", "pack": "Ведро 10 кг", "packu": "Chelak 10 kg", "d": "Премиальное декоративное покрытие. Высокое качество, блестящее покрытие, надёжная защита, экологически безопасно.", "du": "Premium dekorativ qoplama. Yuqori sifat, chiroyli yaltirash, mustahkam qoplama, ekologik xavfsiz."}, "bk_betonkontakt": {"kg": 15.0, "t": "ZERO ART BETON KONTAKT", "ts": "грунтовка с кварцевым наполнителем", "tu": "ZERO ART BETON KONTAKT", "tsu": "kvartsli gruntovka", "pack": "Ведро 15 кг", "packu": "Chelak 15 kg", "d": "Грунтовка с кварцевым наполнителем для прочного сцепления. Высокая адгезия, создаёт шероховатую поверхность, регулирует водопоглощение основания и обеспечивает надёжную основу для покрытия.", "du": "Murakkab asoslar uchun kvartsli gruntovka. Yuqori yopishuvchanlik (adgeziya), g'adir-budur sirt hosil qiladi, asosning suv shimuvchanligini me'yorlaydi va qoplama uchun ishonchli asos yaratadi."}, "wp_waterproff": {"kg": 0, "t": "DOMIK WATERPROFF", "ts": "эластичная гидроизоляционная мастика", "tu": "DOMIK WATERPROFF", "tsu": "elastik gidroizolyatsion mastika", "pack": "", "packu": "", "d": "100% защита от влаги. Не пропускает влагу и воду, обладает высокой эластичностью, без растворителей, быстро высыхает. Подходит для фасадных и внутренних работ. Легко наносится кистью, валиком или шпателем.", "du": "Namlikdan 100% himoya. Namlik va suv o'tkazmaydi, yuqori elastiklikka ega, erituvchilarsiz (razbavitelsiz), tez quriydi. Fasad va ichki ishlar uchun mos. Cho'tka, valik yoki shpakel bilan oson surtiladi."}},V={"1": {"t": "Выберите цвет по вкусу", "tu": "Didingizga mos rangni tanlang", "d": "✨ Выберите цвет по вкусу! Пять палитр: чёрное золото, тёплый беж, шоколад, тёмно-синий и серый. Цвет и фактура задают характер дома.\n❓ Какая палитра ваша? Пишите в комментариях!", "du": "✨ Didingizga mos rangni tanlang!\nBesh xil palitra: qora-oltin, iliq bej, shokolad, to'q ko'k va kulrang. Rang va tekstura uyingiz xarakterini belgilaydi.\n\n❓ Qaysi palitra sizniki? Izohda yozing!\n❤️ Yoqsa layk bosing, do'stingizga ulashing!"}, "2": {"t": "3 цвета — красивая гармония", "tu": "3 ta rang — chiroyli uyg'unlik", "d": "🎨 3 цвета — красивая гармония! Шалфей, крем и терракота: гостиная, спальня, кухня и столовая в одном стиле и с тёплым настроением.\n❓ Какая комната понравилась больше? Пишите в комментариях!", "du": "🎨 3 ta rang — chiroyli uyg'unlik!\nShalfey, krem va terrakota: mehmonxona, yotoqxona, oshxona va ovqatlanish xonasida bir xil uslub, iliq kayfiyat.\n\n❓ Qaysi xona ko'proq yoqdi? Izohda yozing!\n❤️ Layk bosing va ta'mir qilayotgan tanishingizga yuboring!"}, "3": {"t": "Цвет меняет всё", "tu": "Rang hammasini o'zgartiradi", "d": "🖌 Цвет меняет всё! Та же комната, меняется только цвет стен: бордо, зелёный, синий. Интерьер каждый раз выглядит по-новому.\n❓ Какой цвет выбрали бы вы? Пишите в комментариях!", "du": "🖌 Rang hammasini o'zgartiradi!\nBir xil xona, faqat devor rangi boshqa: bordo, yashil, ko'k. Interyer har gal yangicha ko'rinadi.\n\n❓ Siz qaysi rangni tanlagan bo'lardingiz? Izohda yozing!\n❤️ Yoqsa layk bosing va do'stingizga ulashing!"}, "4": {"t": "5 цветов, которые делают интерьер дороже", "tu": "Interyerni qimmatroq ko'rsatadigan 5 ta rang", "d": "💎 5 цветов, которые делают интерьер дороже! Бордо, изумруд, сапфир, оливковый и шоколад: глубокий, богатый, благородный вид.\n❓ Какой понравился? Пишите в комментариях!", "du": "💎 Interyerni qimmatroq ko'rsatadigan 5 ta rang!\nBordo, zumrad yashil, safir ko'k, zaytun va shokolad: boy, chuqur va nafis ko'rinish beradi.\n\n❓ Qaysi biri sizga yoqdi? Izohda yozing!\n❤️ Layk bosing va saqlab qo'ying, ta'mirda asqotadi!"}, "5": {"t": "От бетона до дома мечты", "tu": "Betondan orzudagi uygacha", "d": "🏗 От бетона до дома мечты! Было: голый бетон. Стало: штукатурка, покраска, тёплый свет и паркет. Красивый ремонт начинается с ровной стены и качественных материалов.\n❓ Когда обновим вашу комнату? Пишите в комментариях!", "du": "🏗 Betondan orzudagi uygacha!\nOldin: yalang'och beton. Keyin: suvoq, bo'yoq, issiq yorug'lik va parket. Chiroyli ta'mir tekis devor va sifatli materialdan boshlanadi.\n\n❓ Sizning xonangiz qachon o'zgaradi? Izohda yozing!\n❤️ Layk bosing va do'stingizga yuboring!"}, "6": {"t": "Кухня мечты", "tu": "Orzudagi oshxona", "d": "🍽 Кухня мечты! Дворцовая кухня, мраморный остров, золотые детали. Одна кухня, разные цвета: изумруд или сапфир.\n❓ Какой вариант вам больше нравится? Пишите в комментариях!", "du": "🍽 Orzudagi oshxona!\nSaroydek oshxona, marmar orol, oltin bezaklar. Bitta oshxona, turli ranglar: zumrad yoki safir.\n\n❓ Qaysi biri yoqdi? Izohda yozing!\n❤️ Layk bosing va oilangizga yuboring!"}, "7": {"t": "Цвета кухни: 4 пары", "tu": "Oshxona ranglari: 4 ta juftlik", "d": "🎨 Цвета кухни: 4 пары! Изумруд + шампань, тёмно-синий + золото, бордо + крем, чёрный + орех. Одна кухня, четыре характера.\n❓ Какая пара ваша? Пишите в комментариях!", "du": "🎨 Oshxona ranglari: 4 ta juftlik!\nZumrad + shampan, to'q ko'k + tilla, bordo + krem, qora + yong'oq. Bitta oshxona to'rt xil xarakter.\n\n❓ Qaysi juftlik sizniki? Izohda yozing!\n❤️ Layk bosing va saqlab qo'ying!"}, "8": {"t": "Новый дом готов… а потом приехала семья", "tu": "Yangi uy bitdi… keyin oila ko'chib keldi", "d": "🏡 Новый дом готов… а потом приехала семья 😄\nМама: «Куда гость сядет?» Бабушка: «Постели клеёнку, стол поцарапается». Папа: «Разве это кухня, если нет места для казана?» Дедушка: «Вот теперь это двор!»\n❓ Кто у вас дома так говорит? Пишите в комментариях!", "du": "🏡 Yangi uy bitdi… keyin oila ko'chib keldi 😄\nOyim: «Mehmon kelsa, qayerga o'tiradi?»\nBuvim: «Klyonka yoz, stol tirnalib ketadi»\nDadam: «Qozon turmagan joy oshxonami?»\nBobom: «Mana endi hovli bo'ldi!»\n\n❓ Sizning uyda bu gaplarni kim aytadi? Izohda yozing!\n❤️ Layk bosing va oilangizga yuboring!"}},BOT="https://t.me/domik_zavod_bot";
@@ -697,13 +744,6 @@ function qRender(step){qz.innerHTML="";
   qz.appendChild(Object.assign(el("p","note",t("Подсказка составлена по описаниям материалов. Совместимость слоёв и расход уточнит менеджер.","Tavsiya material tavsiflari asosida tuzilgan. Qatlamlar mosligi va sarfni menejer aniqlashtiradi."))));}
 }
 qRender(1);
-/* ===== palette ===== */
-const PAL=[["Чёрное золото","Qora oltin","#2a2926","#c9a24b","#4a3b2d"],["Тёплый беж","Iliq bej","#d8c3a5","#a98467","#6b4a32"],["Шоколад","Shokolad","#5a3d2e","#b98a62","#2f2018"],["Тёмно-синий","To'q ko'k","#1f3050","#c8a96a","#3a2c22"],["Серый","Kulrang","#9a9ca0","#e4e5e7","#5b5149"]];
-const swb=$("#sw");
-function pal(i){const p=PAL[i];$("#rw").setAttribute("fill",p[2]);$("#ra2").setAttribute("fill",p[3]);$("#ra3").setAttribute("fill",p[3]);$("#rf").setAttribute("fill",p[4]);$$("button",swb).forEach((b,j)=>b.classList.toggle("on",j===i))}
-PAL.forEach((p,i)=>{const b=el("button");const c=el("i");c.style.background=p[2];const s=el("span");s.dataset.i=i;b.append(c,s);b.onclick=()=>pal(i);swb.appendChild(b)});
-function palLabels(){$$("button span",swb).forEach((s,i)=>s.textContent=t(PAL[i][0],PAL[i][1]))}
-palLabels();pal(1);
 /* ===== calculator ===== */
 const cP=$("#cP");
 (function(){const o0=el("option",null,"— / —");o0.value="";cP.appendChild(o0);Object.keys(P).forEach(id=>{if(P[id].kg){const o=el("option",null,P[id].t+" · "+P[id].pack);o.value=id;cP.appendChild(o)}})})();
@@ -751,6 +791,40 @@ function openV(n){const v=V[n];if(!v)return;curV=n;const u=lang==="uz",vid=$("#d
 function stepV(d){const i=VN.indexOf(curV);openV(VN[(i+d+VN.length)%VN.length])}
 $(".vs").addEventListener("click",e=>{const c=e.target.closest(".vc");if(c)openV(+c.dataset.v)});
 $("#dvp").addEventListener("click",()=>stepV(-1));$("#dvn").addEventListener("click",()=>stepV(1));$("#dvv").addEventListener("ended",()=>stepV(1));
+/* ===== v4 premium ===== */
+const HS=$$("#hbg img"),HC=[["Тёмная классика","Qora klassika"],["Светлая гостиная","Yorqin mehmonxona"],["Глубокий синий","To'q ko'k"],["Ванная с золотом","Oltinli hammom"],["Фасад дома","Uy fasadi"]];
+let hi=0;const hdt=$("#hdots");
+function hshow(i){hi=i;HS.forEach((x,j)=>x.classList.toggle("on",j===i));$$("i",hdt).forEach((x,j)=>x.classList.toggle("on",j===i));$("#hct").textContent=t(HC[i][0],HC[i][1])}
+$$("i",hdt).forEach((x,j)=>x.addEventListener("click",()=>hshow(j)));hshow(0);
+setInterval(()=>{if(!document.hidden&&scrollY<innerHeight)hshow((hi+1)%HS.length)},6500);
+/* colour rooms */
+const CR=[["Бордо","Bordo","ra","#5b2b33"],["Шалфей","Shalfey","rb","#7d8a5a"],["Сапфир","Safir","rc","#2f4a73"]];
+const ba2=$("#ba2"),rb=$("#rooms");let cri=0;
+function crShow(i){cri=i;const c=CR[i],im=ba2.querySelectorAll("img");im[0].src=c[2]+"0.jpg";im[1].src=c[2]+"1.jpg";$("#crl").textContent=t(c[0],c[1]).toUpperCase();$$("button",rb).forEach((b,j)=>b.classList.toggle("on",j===i));
+ const r=ba2.querySelector("input");r.value=50;ba2.style.setProperty("--p","50%")}
+CR.forEach((c,i)=>{const b=el("button");const d=el("i");d.style.background=c[3];b.append(d,el("span"));b.onclick=()=>crShow(i);rb.appendChild(b)});
+function palLabels(){$$("button span",rb).forEach((s,i)=>s.textContent=t(CR[i][0],CR[i][1]));$("#crl").textContent=t(CR[cri][0],CR[cri][1]).toUpperCase();hshow(hi);ideasT();sysT()}
+(function(){const r=ba2.querySelector("input");r.addEventListener("input",()=>ba2.style.setProperty("--p",r.value+"%"));
+ let done=false;new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting&&!done){done=true;o.disconnect();let t0=performance.now();(function f(tm){const k=(tm-t0)/1700;if(k>=1){ba2.style.setProperty("--p","50%");r.value=50;return}const v=50+Math.sin(k*Math.PI*2)*24*(1-k);ba2.style.setProperty("--p",v+"%");r.value=v;requestAnimationFrame(f)})(t0)}}),{threshold:.5}).observe(ba2)})();
+crShow(0);
+/* system: 5 steps */
+const SY=[["bk_betonkontakt","Основание","Asos","Прочное сцепление с бетоном","Betonga mustahkam yopishish"],["za_primer","Грунт","Gruntovka","Укрепляет основание, повышает адгезию","Asosni mustahkamlaydi, adgeziyani oshiradi"],["zm_finish","Шпаклёвка","Shpaklyovka","Идеально гладкая поверхность","Mukammal tekis sirt"],["dm_matt_interior","Цвет","Rang","Краска для стен и потолков, устойчива к мытью","Devor va shiftlar uchun bo'yoq, yuvishga chidamli"],["dc_travertino","Декор","Dekor","Эффект натурального травертина","Tabiiy travertin effekti"]];
+const syb=$("#sy");
+SY.forEach((s,i)=>{if(!P[s[0]])return;const d=el("div","sp5 sp");d.dataset.id=s[0];const n=el("div","no",String(i+1));const im=el("div","im");const g=el("img");g.src=""+s[0]+".jpg";g.alt=P[s[0]].t;g.loading="lazy";g.width=480;g.height=480;im.appendChild(g);
+ d.append(n,im,el("h3"),el("p"),el("small"));d.onclick=()=>openP(s[0]);syb.appendChild(d)});
+function sysT(){$$(".sp5",syb).forEach(d=>{const s=SY.find(x=>x[0]===d.dataset.id);d.querySelector("h3").textContent=t(s[1],s[2]);d.querySelector("p").textContent=t(s[3],s[4]);d.querySelector("small").textContent=pn(s[0])})}
+sysT();
+/* ideas bento */
+const ID=[["h5","Фасад дома","Uy fasadi"],["h2","Светлая гостиная","Yorqin mehmonxona"],["h1","Тёмная классика","Qora klassika"],["h4","Ванная с золотом","Oltinli hammom"],["h3","Глубокий синий","To'q ko'k yotoqxona"],["g6","Кухня","Oshxona"],["g7","Изумрудная спальня","Zumrad yotoqxona"],["g8","Оливковая кухня","Zaytun oshxona"]];
+const bn=$("#bn");
+ID.forEach((x,i)=>{const b=el("button","bt");const im=el("img");im.src=x[0]+".jpg";im.alt=x[1];im.loading="lazy";b.append(im,el("span"));b.onclick=()=>{$("#dli").src=x[0]+".jpg";$("#dlt").textContent=t(x[1],x[2]);dL.showModal();document.body.style.overflow="hidden"};bn.appendChild(b)});
+function ideasT(){$$(".bt",bn).forEach((b,i)=>b.querySelector("span").textContent=t(ID[i][1],ID[i][2]))}ideasT();
+const dL=$("#dl");dL.addEventListener("click",e=>{if(e.target.hasAttribute("data-close"))dL.close()});dL.addEventListener("close",()=>{document.body.style.overflow=""});
+$("#dlq").addEventListener("click",()=>{dL.close();$("#quiz").scrollIntoView({behavior:"smooth"})});
+/* spotlight */
+$$(".pc,.wc,.st,.sc2,.qri,.rc").forEach(c=>c.classList.add("sp"));
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".sp");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")},{passive:true});
+palLabels();
 /* ===== progress + up ===== */
 const prg=$("#pr"),upb=$("#up");
 function onScr(){const dh=h.scrollHeight-innerHeight;prg.style.width=(dh>0?scrollY/dh*100:0)+"%";upb.hidden=scrollY<900}
