@@ -55,7 +55,7 @@ header.sc{background:rgba(11,11,12,.82);backdrop-filter:blur(14px);-webkit-backd
 .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--acc2)}
 .tag i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(255,138,61,.2);animation:pl 2s infinite}
 @keyframes pl{50%{box-shadow:0 0 0 8px rgba(255,138,61,0)}}
-h1{font:700 clamp(30px,5.6vw,60px)/1.08 var(--fd);letter-spacing:-1.2px;margin:18px 0 18px}
+h1{font:700 clamp(25px,3.7vw,44px)/1.14 var(--fd);letter-spacing:-.6px;margin:18px 0 18px}
 h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:clamp(16px,2vw,19px);color:var(--hint);max-width:560px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -85,7 +85,7 @@ h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;back
 
 section{padding:84px 0}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--acc)}
-h2{font:700 clamp(26px,4vw,42px)/1.12 var(--fd);letter-spacing:-.8px;margin:12px 0 14px}
+h2{font:700 clamp(23px,3.2vw,34px)/1.15 var(--fd);letter-spacing:-.5px;margin:12px 0 14px}
 .sec-lead{color:var(--hint);max-width:640px;font-size:17px}
 .hd2{margin-bottom:38px}
 
@@ -127,6 +127,21 @@ h2{font:700 clamp(26px,4vw,42px)/1.12 var(--fd);letter-spacing:-.8px;margin:12px
 .play::before{content:"";position:absolute;left:23px;top:18px;border-left:16px solid #fff;border-block:11px solid transparent}
 .vc:hover .play{transform:scale(1.1)}
 .vt{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;text-align:left;font-weight:800;font-size:14px;line-height:1.25}
+
+
+/* before / after */
+.bag{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+@media(max-width:860px){.bag{grid-template-columns:1fr;gap:30px}}
+.ba{--p:50%;position:relative;width:min(340px,86vw);aspect-ratio:9/16;margin:0 auto;border-radius:26px;overflow:hidden;border:1px solid #3a3a40;box-shadow:0 40px 80px -30px rgba(255,138,61,.4);user-select:none;touch-action:pan-y;background:#000}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .af{clip-path:inset(0 0 0 var(--p))}
+.ba .ln{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:var(--grad);box-shadow:0 0 18px rgba(255,138,61,.8);pointer-events:none}
+.ba .kn{position:absolute;top:50%;left:var(--p);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--grad);color:#1a1008;display:grid;place-items:center;font-weight:800;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.5);pointer-events:none}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .lb{position:absolute;bottom:14px;padding:6px 12px;border-radius:999px;background:rgba(11,11,12,.7);backdrop-filter:blur(6px);font-size:12px;font-weight:800;letter-spacing:.5px;pointer-events:none}
+.ba .l1{left:14px}.ba .l2{right:14px}
+.ck{margin-top:22px;display:flex;flex-direction:column;gap:12px;color:var(--hint)}
+.ck div{display:flex;gap:12px;align-items:flex-start}.ck i{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(255,138,61,.14);color:var(--acc);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;margin-top:1px}
 
 /* steps */
 .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
@@ -231,6 +246,19 @@ dialog::backdrop{background:rgba(5,5,6,.82);backdrop-filter:blur(6px)}
 </div></div>
 
 <div class="mq" aria-hidden="true"><div class="mt"><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span><span>ZERO MIX</span><span>ZeroGips</span><span>ZERO ART</span><span>DOMIK</span></div></div>
+
+<section id="beforeafter"><div class="w bag">
+<div><div class="eyebrow rv"><span data-l="ru">До и после</span><span data-l="uz">Oldin va keyin</span></div>
+<h2 class="rv"><span data-l="ru">От голого бетона до готового интерьера</span><span data-l="uz">Yalang'och betondan tayyor interyergacha</span></h2>
+<p class="sec-lead rv"><span data-l="ru">Потяните ползунок. Ровная основа, грунтовка, шпаклёвка и краска превращают пустую коробку в дом, в котором хочется жить.</span><span data-l="uz">Slayderni suring. Tekis asos, gruntovka, shpaklyovka va bo'yoq bo'sh xonani yashashni xohlaydigan uyga aylantiradi.</span></p>
+<div class="ck rv">
+<div><i>1</i><span><b style="color:var(--tx)" data-l="ru">Основание и пол.</b><b style="color:var(--tx)" data-l="uz">Asos va pol.</b> <span data-l="ru">Бетоноконтакт, стяжка и наливной пол.</span><span data-l="uz">Betonkontakt, qoplama va quyma pol.</span></span></div>
+<div><i>2</i><span><b style="color:var(--tx)" data-l="ru">Стены.</b><b style="color:var(--tx)" data-l="uz">Devorlar.</b> <span data-l="ru">Грунтовка и шпаклёвка для идеальной поверхности.</span><span data-l="uz">Mukammal sirt uchun gruntovka va shpaklyovka.</span></span></div>
+<div><i>3</i><span><b style="color:var(--tx)" data-l="ru">Цвет и защита.</b><b style="color:var(--tx)" data-l="uz">Rang va himoya.</b> <span data-l="ru">Краски и декоративные покрытия DOMIK.</span><span data-l="uz">DOMIK bo'yoq va dekorativ qoplamalari.</span></span></div>
+</div>
+<div class="cta rv"><a class="btn p" href="#catalog"><span data-l="ru">Подобрать материалы</span><span data-l="uz">Materiallarni tanlash</span></a></div></div>
+<div class="rv"><div class="ba" id="ba"><img src="ba_before.jpg" alt="До" width="720" height="1280" loading="lazy"><img class="af" src="ba_after.jpg" alt="После" width="720" height="1280" loading="lazy"><div class="ln"></div><div class="kn">⇄</div><span class="lb l1"><span data-l="ru">ДО</span><span data-l="uz">OLDIN</span></span><span class="lb l2"><span data-l="ru">ПОСЛЕ</span><span data-l="uz">KEYIN</span></span><input type="range" min="0" max="100" value="50" aria-label="before after"></div></div>
+</div></section>
 
 <section><div class="w">
 <div class="hd2 rv"><div class="eyebrow"><span data-l="ru">Почему DOMIK</span><span data-l="uz">Nega DOMIK</span></div>
@@ -432,6 +460,11 @@ $(".vs").addEventListener("click",e=>{const c=e.target.closest(".vc");if(!c)retu
  const vid=$("#dvv");vid.src="v"+n+".mp4";vid.poster="c"+n+".jpg";$("#dvt").textContent=u?v.tu:v.t;$("#dvd").textContent=u?v.du:v.d;dv.showModal();document.body.style.overflow="hidden";vid.play().catch(()=>{})});
 [dp,dv].forEach(d=>{d.addEventListener("click",e=>{if(e.target.hasAttribute("data-close"))d.close()});
  d.addEventListener("close",()=>{document.body.style.overflow="";const v=$("#dvv");if(d===dv){v.pause();v.removeAttribute("src");v.load()}})});
+/* before/after slider */
+(function(){const b=$("#ba");if(!b)return;const r=b.querySelector("input");const set=v=>b.style.setProperty("--p",v+"%");
+ r.addEventListener("input",()=>set(r.value));
+ let done=false;new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting&&!done){done=true;o.disconnect();let t0=performance.now();
+  (function f(t){const k=(t-t0)/1600;if(k>=1){set(50);r.value=50;return}const v=50+Math.sin(k*Math.PI*2)*22*(1-k);set(v);r.value=v;requestAnimationFrame(f)})(t0)}}),{threshold:.5}).observe(b)})();
 /* pause hero video when off-screen */
 const hv=$(".phone video");if(hv){new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?hv.play().catch(()=>{}):hv.pause()),{threshold:.1}).observe(hv)}
 </script>
